@@ -1,0 +1,44 @@
+{
+  "repo": {
+    "owner": "aufadelmeizt2",
+    "name": "porgy",
+    "branch": "main",
+    "pagesUrl": "https://aufadelmeizt2.github.io/porgy/",
+    "rawUrl": "https://raw.githubusercontent.com/aufadelmeizt2/porgy/main/",
+    "githubUrl": "https://github.com/aufadelmeizt2/porgy"
+  },
+  "generatedAt": "2026-12-28T02:40:14Z",
+  "count": 1,
+  "clips": [
+    {
+      "id": "Porgy and Bess 1993",
+      "folder": "Porgy and Bess 1993",
+      "title": "Porgy and Bess (1993)",
+      "description": "",
+      "tags": [],
+      "repo": "aufadelmeizt2/porgy-data-1",
+      "branch": "main",
+      "src": "Porgy and Bess 1993/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/aufadelmeizt2/porgy-data-1/main/Porgy%20and%20Bess%201993/index.m3u8",
+      "thumbnail": "Porgy and Bess 1993/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/aufadelmeizt2/porgy-data-1/main/Porgy%20and%20Bess%201993/thumb.jpg",
+      "duration": 11012.56,
+      "durationLabel": "3:03:33",
+      "segments": 1101,
+      "fileCount": 1105,
+      "sizeMB": 1661.85,
+      "createdAt": "2026-12-28T02:21:15Z",
+      "imdbId": "tt0053182",
+      "subtitles": [
+        {
+          "id": "en",
+          "lang": "en",
+          "label": "English",
+          "src": "Porgy and Bess 1993/subs/en.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/aufadelmeizt2/porgy-data-1/main/Porgy%20and%20Bess%201993/subs/en.vtt",
+          "default": true
+        }
+      ]
+    }
+  ]
+}
