@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/aufadelmeizt2/porgy/main/",
     "githubUrl": "https://github.com/aufadelmeizt2/porgy"
   },
-  "generatedAt": "2026-12-28T02:40:14Z",
-  "count": 1,
+  "generatedAt": "2026-12-28T03:13:25Z",
+  "count": 2,
   "clips": [
     {
       "id": "Porgy and Bess 1993",
@@ -39,6 +39,25 @@
           "default": true
         }
       ]
+    },
+    {
+      "id": "Porgy and Bess 2012",
+      "folder": "Porgy and Bess 2012",
+      "title": "Porgy and Bess (2012)",
+      "description": "",
+      "tags": [],
+      "repo": "aufadelmeizt2/porgy-data-2",
+      "branch": "main",
+      "src": "Porgy and Bess 2012/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/aufadelmeizt2/porgy-data-2/main/Porgy%20and%20Bess%202012/index.m3u8",
+      "thumbnail": "Porgy and Bess 2012/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/aufadelmeizt2/porgy-data-2/main/Porgy%20and%20Bess%202012/thumb.jpg",
+      "duration": 12101.76,
+      "durationLabel": "3:21:42",
+      "segments": 1211,
+      "fileCount": 1214,
+      "sizeMB": 3762.52,
+      "createdAt": "2026-12-28T02:47:13Z"
     }
   ]
 }
