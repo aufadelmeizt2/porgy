@@ -1,68 +1,142 @@
 {
-    "repo":  {
-                 "owner":  "aufadelmeizt2",
-                 "name":  "porgy",
-                 "branch":  "main",
-                 "pagesUrl":  "https://aufadelmeizt2.github.io/porgy/",
-                 "rawUrl":  "https://raw.githubusercontent.com/aufadelmeizt2/porgy/main/",
-                 "githubUrl":  "https://github.com/aufadelmeizt2/porgy"
-             },
-    "generatedAt":  "2026-12-28T03:13:25Z",
-    "count":  2,
-    "clips":  [
-                  {
-                      "id":  "Porgy and Bess 1993",
-                      "folder":  "Porgy and Bess 1993",
-                      "title":  "Porgy and Bess (1993)",
-                      "description":  "",
-                      "tags":  [
-
-                               ],
-                      "repo":  "aufadelmeizt2/porgy-data-1",
-                      "branch":  "main",
-                      "src":  "Porgy and Bess 1993/index.m3u8",
-                      "remoteUrl":  "https://raw.githubusercontent.com/aufadelmeizt2/porgy-data-1/main/Porgy%20and%20Bess%201993/index.m3u8",
-                      "thumbnail":  "Porgy and Bess 1993/thumb.jpg",
-                      "remoteThumbnail":  "https://raw.githubusercontent.com/aufadelmeizt2/porgy-data-1/main/Porgy%20and%20Bess%201993/thumb.jpg",
-                      "duration":  11012.56,
-                      "durationLabel":  "3:03:33",
-                      "segments":  1101,
-                      "fileCount":  1105,
-                      "sizeMB":  1661.85,
-                      "createdAt":  "2026-12-28T02:21:15Z",
-                      "imdbId":  "tt0053182",
-                      "subtitles":  [
-                                        {
-                                            "id":  "en",
-                                            "lang":  "en",
-                                            "label":  "English",
-                                            "src":  "Porgy and Bess 1993/subs/en.vtt",
-                                            "remoteUrl":  "https://raw.githubusercontent.com/aufadelmeizt2/porgy-data-1/main/Porgy%20and%20Bess%201993/subs/en.vtt",
-                                            "default":  true
-                                        }
-                                    ]
-                  },
-                  {
-                      "id":  "Porgy and Bess 2012",
-                      "folder":  "Porgy and Bess 2012",
-                      "title":  "Porgy and Bess (2012)",
-                      "description":  "",
-                      "tags":  [
-
-                               ],
-                      "repo":  "aufadelmeizt2/porgy-data-2",
-                      "branch":  "main",
-                      "src":  "Porgy and Bess 2012/index.m3u8",
-                      "remoteUrl":  "https://raw.githubusercontent.com/aufadelmeizt2/porgy-data-2/main/Porgy%20and%20Bess%202012/index.m3u8",
-                      "thumbnail":  "Porgy and Bess 2012/thumb.jpg",
-                      "remoteThumbnail":  "https://raw.githubusercontent.com/aufadelmeizt2/porgy-data-2/main/Porgy%20and%20Bess%202012/thumb.jpg",
-                      "duration":  12101.76,
-                      "durationLabel":  "3:21:42",
-                      "segments":  1211,
-                      "fileCount":  1214,
-                      "sizeMB":  3762.52,
-                      "createdAt":  "2026-12-28T02:47:13Z"
-                  }
-              ],
-    "sortOrder":  "asc"
+  "repo": {
+    "owner": "aufadelmeizt2",
+    "name": "porgy",
+    "branch": "main",
+    "pagesUrl": "https://aufadelmeizt2.github.io/porgy/",
+    "rawUrl": "https://raw.githubusercontent.com/aufadelmeizt2/porgy/main/",
+    "githubUrl": "https://github.com/aufadelmeizt2/porgy"
+  },
+  "generatedAt": "2026-12-29T11:30:00Z",
+  "count": 3,
+  "clips": [
+    {
+      "id": "Porgy and Bess 1993",
+      "folder": "Porgy and Bess 1993",
+      "title": "Porgy and Bess (1993)",
+      "description": "",
+      "tags": [],
+      "repo": "aufadelmeizt2/porgy-data-1",
+      "branch": "main",
+      "src": "Porgy and Bess 1993/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/aufadelmeizt2/porgy-data-1/main/Porgy%20and%20Bess%201993/index.m3u8",
+      "thumbnail": "Porgy and Bess 1993/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/aufadelmeizt2/porgy-data-1/main/Porgy%20and%20Bess%201993/thumb.jpg",
+      "duration": 11012.56,
+      "durationLabel": "3:03:33",
+      "segments": 1101,
+      "fileCount": 1105,
+      "sizeMB": 1661.85,
+      "createdAt": "2026-12-28T02:21:15Z",
+      "imdbId": "tt0053182",
+      "subtitles": [
+        {
+          "id": "en",
+          "lang": "en",
+          "label": "English",
+          "src": "Porgy and Bess 1993/subs/en.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/aufadelmeizt2/porgy-data-1/main/Porgy%20and%20Bess%201993/subs/en.vtt",
+          "default": true
+        }
+      ]
+    },
+    {
+      "id": "Porgy and Bess 2012",
+      "folder": "Porgy and Bess 2012",
+      "title": "Porgy and Bess (2012)",
+      "description": "",
+      "tags": [],
+      "repo": "aufadelmeizt2/porgy-data-2",
+      "branch": "main",
+      "src": "Porgy and Bess 2012/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/aufadelmeizt2/porgy-data-2/main/Porgy%20and%20Bess%202012/index.m3u8",
+      "thumbnail": "Porgy and Bess 2012/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/aufadelmeizt2/porgy-data-2/main/Porgy%20and%20Bess%202012/thumb.jpg",
+      "duration": 12101.76,
+      "durationLabel": "3:21:42",
+      "segments": 1211,
+      "fileCount": 1214,
+      "sizeMB": 3762.52,
+      "createdAt": "2026-12-28T02:47:13Z"
+    },
+    {
+      "id": "Porgy and Bess 2020",
+      "folder": "Porgy and Bess 2020",
+      "title": "Porgy and Bess (2020 — Met Opera)",
+      "description": "",
+      "tags": [],
+      "repo": "aufadelmeizt2/porgy-data-3",
+      "branch": "main",
+      "src": "Porgy and Bess 2020/index.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/aufadelmeizt2/porgy-data-3/main/Porgy%20and%20Bess%202020/index.m3u8",
+      "thumbnail": "Porgy and Bess 2020/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/aufadelmeizt2/porgy-data-3/main/Porgy%20and%20Bess%202020/thumb.jpg",
+      "duration": 12508.56,
+      "durationLabel": "3:28:29",
+      "segments": 2086,
+      "fileCount": 2095,
+      "sizeMB": 7059.22,
+      "createdAt": "2026-12-29T11:30:00Z",
+      "imdbId": "tt11062312",
+      "subtitles": [
+        {
+          "id": "en",
+          "lang": "en",
+          "label": "English",
+          "src": "Porgy and Bess 2020/subs/en.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/aufadelmeizt2/porgy-data-3/main/Porgy%20and%20Bess%202020/subs/en.vtt",
+          "default": true
+        },
+        {
+          "id": "de",
+          "lang": "de",
+          "label": "German",
+          "src": "Porgy and Bess 2020/subs/de.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/aufadelmeizt2/porgy-data-3/main/Porgy%20and%20Bess%202020/subs/de.vtt",
+          "default": false
+        },
+        {
+          "id": "fr",
+          "lang": "fr",
+          "label": "French",
+          "src": "Porgy and Bess 2020/subs/fr.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/aufadelmeizt2/porgy-data-3/main/Porgy%20and%20Bess%202020/subs/fr.vtt",
+          "default": false
+        },
+        {
+          "id": "es",
+          "lang": "es",
+          "label": "Spanish",
+          "src": "Porgy and Bess 2020/subs/es.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/aufadelmeizt2/porgy-data-3/main/Porgy%20and%20Bess%202020/subs/es.vtt",
+          "default": false
+        },
+        {
+          "id": "ru",
+          "lang": "ru",
+          "label": "Russian",
+          "src": "Porgy and Bess 2020/subs/ru.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/aufadelmeizt2/porgy-data-3/main/Porgy%20and%20Bess%202020/subs/ru.vtt",
+          "default": false
+        },
+        {
+          "id": "pl",
+          "lang": "pl",
+          "label": "Polish",
+          "src": "Porgy and Bess 2020/subs/pl.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/aufadelmeizt2/porgy-data-3/main/Porgy%20and%20Bess%202020/subs/pl.vtt",
+          "default": false
+        },
+        {
+          "id": "sv",
+          "lang": "sv",
+          "label": "Swedish",
+          "src": "Porgy and Bess 2020/subs/sv.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/aufadelmeizt2/porgy-data-3/main/Porgy%20and%20Bess%202020/subs/sv.vtt",
+          "default": false
+        }
+      ]
+    }
+  ],
+  "sortOrder": "asc"
 }
